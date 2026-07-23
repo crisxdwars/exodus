@@ -1,0 +1,5 @@
+/home/chrs/qt/settings/build/CMakeFiles/hypr_qt_launcher.dir
+/home/chrs/qt/settings/build/CMakeFiles/edit_cache.dir
+/home/chrs/qt/settings/build/CMakeFiles/rebuild_cache.dir
+/home/chrs/qt/settings/build/CMakeFiles/hypr_qt_launcher_autogen_timestamp_deps.dir
+/home/chrs/qt/settings/build/CMakeFiles/hypr_qt_launcher_autogen.dir

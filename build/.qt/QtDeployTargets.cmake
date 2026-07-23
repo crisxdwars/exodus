@@ -1,0 +1,2 @@
+set(__QT_DEPLOY_TARGET_hypr_qt_launcher_FILE /home/chrs/qt/settings/build/hypr_qt_launcher)
+set(__QT_DEPLOY_TARGET_hypr_qt_launcher_TYPE EXECUTABLE)
